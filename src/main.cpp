@@ -14,7 +14,7 @@ DNSServer dnsServer;
 const char* ssid = "espui";
 const char* password = "espui";
 
-const char* hostname = "ADFWEBUI";
+const char* hostname = "ADF-WebUI";
 
 uint16_t mainTab, pllTab, statusLabel, powerSelect, stepSelect;
 
