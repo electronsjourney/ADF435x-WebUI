@@ -11,10 +11,10 @@ DNSServer dnsServer;
 
 #define UICOLOR Wetasphalt
 
-const char* ssid = "ADFWEBUI";
+const char* ssid = "espui";
 const char* password = "espui";
 
-const char* hostname = "espui";
+const char* hostname = "ADFWEBUI";
 
 uint16_t mainTab, pllTab, statusLabel, powerSelect, stepSelect;
 
